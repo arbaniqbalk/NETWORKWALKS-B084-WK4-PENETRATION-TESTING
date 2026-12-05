@@ -42,9 +42,18 @@ The project covers four milestones, from initial reconnaissance to final securit
 - Documented the initial reconnaissance results.
 
 **Screenshots:**
-- Screenshot 01: Initial environment and project setup.
-- Screenshot 02: Robots.txt inspection.
-- Screenshot 03: Reconnaissance evidence.
+
+**01 - Initial environment and project setup**
+
+![01 - Initial environment and project setup](Screenshots/01-Initial%20environment%20and%20project%20setup.png)
+
+**02 - Robots.txt inspection**
+
+![02 - Robots.txt inspection](Screenshots/02-Robots.txt%20inspection.png)
+
+**03 - Reconnaissance evidence**
+
+![03 - Reconnaissance evidence](Screenshots/03-Reconnaissance%20evidence.png)
 
 #### Milestone 2: PDF Encryption Analysis
 
@@ -56,11 +65,26 @@ The project covers four milestones, from initial reconnaissance to final securit
 - Documented the analysis results.
 
 **Screenshots:**
-- Screenshot 04: PDF file identification.
-- Screenshot 05: Hash extraction.
-- Screenshot 06: Password auditing.
-- Screenshot 07: QPDF installation.
-- Screenshot 08: PDF decryption result.
+
+**04 - PDF file identification**
+
+![04 - PDF file identification](Screenshots/04-PDF%20file%20identification.png)
+
+**05 - Hash extraction**
+
+![05 - Hash extraction](Screenshots/05-Hash%20extraction.png)
+
+**06 - Password auditing**
+
+![06 - Password auditing](Screenshots/06-Password%20auditing.png)
+
+**07 - QPDF installation**
+
+![07 - QPDF installation](Screenshots/07-QPDF%20installation.png)
+
+**08 - PDF decryption result**
+
+![08 - PDF decryption result](Screenshots/08-PDF%20decryption%20result.png)
 
 #### Milestone 3: Deep Reconnaissance and Metadata Analysis
 
@@ -71,11 +95,22 @@ The project covers four milestones, from initial reconnaissance to final securit
 - Prepared redacted evidence summaries to protect sensitive information.
 
 **Screenshots:**
-- Screenshot 09: ExifTool execution & PDF metadata output. 
-- Screenshot 10: Metadata reconnaissance finding.
-- Screenshot 11: Backup directory exposure finding.
-- Screenshot 12: Documented findings.
 
+**09 - ExifTool execution and PDF metadata output**
+
+![09 - ExifTool execution and PDF metadata output](Screenshots/09-ExifTool%20execution%20%26%20PDF%20metadata%20output.png)
+
+**10 - Metadata reconnaissance finding**
+
+![10 - Metadata reconnaissance finding](Screenshots/10-Metadata%20reconnaissance%20finding.png)
+
+**11 - Backup directory exposure finding**
+
+![11 - Backup directory exposure finding](Screenshots/11-Backup%20directory%20exposure%20finding.png)
+
+**12 - Documented findings**
+
+![12 - Documented findings](Screenshots/12-Documented%20findings.png)
 
 #### Milestone 4: Penetration Testing Report
 
@@ -85,7 +120,10 @@ The project covers four milestones, from initial reconnaissance to final securit
 - Prepared the professional penetration testing report.
 
 **Screenshot:**
-- Screenshot 13: Final penetration testing report.
+
+**13 - Final penetration testing report**
+
+![13 - Final penetration testing report](Screenshots/13-Final%20penetration%20testing%20report.png)
 
 ### 5. Problems Encountered
 
@@ -122,4 +160,4 @@ LinkedIn: [arbaniqbalk](https://www.linkedin.com/in/arbaniqbalk/)
 
 ---
 
-**Disclaimer:** This project is intended for educational and authorized security assessment purposes. Sensitive personal, financial, and confidential records have been excluded or redacted from this repository.
+**Disclaimer:** This project is intended for educational and authorized security assessment purposes. Sensitive personal, financial, and confidential records have been excluded or redacted from the repository.
