@@ -43,7 +43,7 @@ The project covers four milestones, from initial reconnaissance to final securit
 
 **Screenshots:**
 - Screenshot 01: Initial environment and project setup.
-- Screenshot 02: robots.txt inspection.
+- Screenshot 02: Robots.txt inspection.
 - Screenshot 03: Reconnaissance evidence.
 
 #### Milestone 2: PDF Encryption Analysis
@@ -71,12 +71,11 @@ The project covers four milestones, from initial reconnaissance to final securit
 - Prepared redacted evidence summaries to protect sensitive information.
 
 **Screenshots:**
-- Screenshot 09: ExifTool execution.
-- Screenshot 10: PDF metadata output.
-- Screenshot 11: Metadata reconnaissance finding.
-- Screenshot 12: Backup directory exposure finding.
-- Screenshot 13: Redacted evidence documentation.
-- Screenshot 14: Backup exposure evidence with sensitive content redacted.
+- Screenshot 09: ExifTool execution & PDF metadata output. 
+- Screenshot 10: Metadata reconnaissance finding.
+- Screenshot 11: Backup directory exposure finding.
+- Screenshot 12: Documented findings.
+
 
 #### Milestone 4: Penetration Testing Report
 
@@ -86,7 +85,7 @@ The project covers four milestones, from initial reconnaissance to final securit
 - Prepared the professional penetration testing report.
 
 **Screenshot:**
-- Screenshot 15: Final penetration testing report.
+- Screenshot 13: Final penetration testing report.
 
 ### 5. Problems Encountered
 
